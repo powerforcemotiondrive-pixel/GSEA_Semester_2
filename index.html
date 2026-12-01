@@ -616,13 +616,9 @@
                   <div id="card-desc" class="space-y-2"></div>
                 </div>
                 
-                <!-- Primary Action Dock: Button + Label pinned cleanly inside the card -->
-                <div id="action-dock" class="pt-2.5 border-t border-slate-200/70 flex flex-wrap sm:flex-nowrap items-center gap-2.5 sm:gap-3">
-                  <div id="action-links-container" class="shrink-0"></div>
-                  <div id="action-dock-label" class="flex items-center gap-2 shrink-0 select-none whitespace-nowrap">
-                    <span id="action-dock-dot" class="w-2 h-2 rounded-full transition-colors duration-200" style="background-color: #374151;"></span>
-                    <span id="action-dock-title" class="font-mono text-[10px] sm:text-[10.5px] font-bold uppercase tracking-wider text-slate-500">Session 01 Study Resources</span>
-                  </div>
+                <!-- Primary Action Dock: Buttons pinned cleanly inside the card -->
+                <div id="action-dock" class="pt-2.5 border-t border-slate-200/70 flex flex-wrap items-center gap-2.5 sm:gap-3">
+                  <div id="action-links-container" class="flex flex-wrap sm:flex-nowrap items-center gap-2 sm:gap-2.5"></div>
                 </div>
               </div>
 
@@ -706,7 +702,7 @@
         <!-- Drawer Header -->
         <header id="modal-header" class="textured-surface bg-[#374151] text-white px-4 py-3.5 sm:px-6 sm:py-4 flex flex-col gap-3 border-b border-[#1f2937] shrink-0">
           <div class="flex items-center justify-between gap-2.5 sm:gap-3">
-            <div class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-3 min-w-0">
+            <div class="flex items-center gap-2.5 min-w-0">
               <span id="modal-tag" class="bg-amber-500/15 border border-amber-500/35 text-amber-300 font-mono text-[10.5px] sm:text-xs font-bold px-2.5 py-0.5 sm:py-1 rounded-md tracking-wide w-fit shrink-0">Module 1 • Session 1</span>
               <h2 id="modal-title" class="text-sm sm:text-base font-bold text-white truncate">Session Details</h2>
             </div>
@@ -720,7 +716,7 @@
           </div>
 
           <!-- Modal Navigation Tab Strip -->
-          <nav id="modal-tab-strip" class="inline-flex items-center gap-1 bg-slate-900/80 backdrop-blur-md p-1 rounded-xl border border-white/12 shadow-inner overflow-x-auto max-w-full text-xs select-none">
+          <nav id="modal-tab-strip" class="flex items-center gap-1 overflow-x-auto p-1 text-xs select-none bg-slate-900/80 backdrop-blur-md border border-white/12 rounded-xl shadow-inner scrollbar-none">
             <button data-tab="objectives" id="modal-tab-objectives" class="modal-tab-btn modal-tab-standard flex items-center gap-1 px-3 py-1.5 rounded-lg font-bold text-slate-200 hover:text-white hover:bg-white/10 transition-all cursor-pointer">Objectives</button>
             <button data-tab="plan" id="modal-tab-plan" class="modal-tab-btn modal-tab-standard flex items-center gap-1 px-3 py-1.5 rounded-lg font-bold text-slate-200 hover:text-white hover:bg-white/10 transition-all cursor-pointer">Lesson Plan</button>
             <button data-tab="plan_obj" id="modal-tab-plan-obj" class="modal-tab-btn flex items-center gap-1 px-3 py-1.5 rounded-lg font-bold text-slate-200 hover:text-white hover:bg-white/10 transition-all cursor-pointer hidden">Lesson Plan / Objectives</button>
