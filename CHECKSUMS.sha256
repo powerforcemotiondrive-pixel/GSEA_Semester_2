@@ -2,7 +2,7 @@
 # ENAC GSEA English Learning Platform — Cryptographic SHA-256 Manifest
 # Author & Pedagogical Architect: Phil PARRIS (Département LH / LAN)
 # © 2026 Phil PARRIS. All Rights Reserved.
-# Generated: 2026-12-01T14:03:05.138Z
+# Generated: 2026-12-02T20:44:15.181Z
 # ============================================================================
 
 7f4c2c527b9ec13a6534845ecc4de3c157dc7a7557d0e8ef5a9ea8b5ca06c4f1  imsmanifest.xml
@@ -10,7 +10,7 @@
 b66116ec59375fe9dde867b7a14161bac0a6783846be4921c399a9ce5181c217  index.html
 44ec3f871fbb56a84646a04fdf6854bbaa88e1ad3c8d7e55b9ec55dd55c37208  admin.html
 438013b62da4a37d3227a380723251ae389ee216022e88641b7374183afcfa01  presentation.html
-9b942f25da36225224e622900519317a99e933076c0331a6ead9637d0c6c9ea6  portfolio.html
+970292d55436bd62c18c4be2c6ed00ee89d01a804848b5b44e3186358a735978  portfolio.html
 93414830a71d1cb256196bf3bfde0a845a3a563520b07112247290d75c75b9aa  immersion.html
 05fca1a8b7a43498f0aafa8ca5e6b81c01e246d100d45d3f995e7388ecc2b121  output.css
 c33b4321f0fa7264f13c278c11551eb225322bc9ec0e6139576cdb430cbb6a2a  data/course-data.js
