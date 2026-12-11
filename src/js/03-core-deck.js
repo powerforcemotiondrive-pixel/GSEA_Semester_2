@@ -234,7 +234,7 @@
       }
       const mainTitle = document.getElementById('deck-main-title');
       if (mainTitle) {
-        mainTitle.textContent = currentProgram === 'aas' ? 'GSEA SEMESTER 2 AT (LV122E)' : 'GSEA SEMESTER 2 AG (LV102E)';
+        mainTitle.textContent = 'GSEA Semester 2';
       }
       const footerTrack = document.getElementById('footer-curriculum-track');
       if (footerTrack) {
@@ -485,7 +485,7 @@
       // Header Main Title & Subheader
       const mainTitle = document.getElementById('deck-main-title');
       if (mainTitle) {
-        mainTitle.textContent = currentProgram === 'aas' ? 'GSEA SEMESTER 2 AT (LV122E)' : 'GSEA SEMESTER 2 AG (LV102E)';
+        mainTitle.textContent = 'GSEA Semester 2';
       }
 
       const subtitle = document.getElementById('deck-subtitle');
